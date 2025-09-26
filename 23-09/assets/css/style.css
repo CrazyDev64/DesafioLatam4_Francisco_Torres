@@ -1,0 +1,75 @@
+/* Newsletter section adjustments to match reference image */
+.newsletter-form .form-control {
+	border-radius: 0;
+	font-size: 1rem;
+	width: 1800px;
+	min-width: 0;
+	max-width: none;
+;
+}
+.newsletter-form {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+.newsletter-form .btn-light {
+	border-radius: 0;
+	font-weight: 500;
+	color: #212529;
+	background: #fff;
+	border: none;
+	box-shadow: none;
+	transition: background 0.2s;
+}
+.newsletter-form .btn-light:hover {
+	background: #f8f9fa;
+}
+
+/* Typography: Roboto */
+body, h1, h2, h3, h4, h5, h6 {
+	font-family: 'Roboto', Arial, sans-serif;
+}
+
+body {
+	font-weight: 300;
+	color: #212529;
+}
+
+h1, h2, h3, h4, h5, h6, .fw-bold {
+	font-weight: 500 !important;
+}
+
+/* Custom color for secondary text if needed */
+.text-secondary {
+	color: #707070 !important;
+}
+
+/* Background color override if needed */
+.bg-light {
+	background-color: #F8F9FA !important;
+}
+
+/* Ensure white backgrounds */
+.bg-white {
+	background-color: #fff !important;
+}
+
+/* Success color override if needed */
+.text-success {
+	color: #28a745 !important;
+}
+.bg-success {
+	background-color: #28a745 !important;
+}
+
+/* Línea separadora de la card (como la maqueta) */
+.card-separator {
+	border-top: 2px solid #727171;
+	margin: 0.5rem 0 0.5rem 0;
+}
+
+/* Ajuste de precios en el pie de la card */
+.card-footer {
+	background: #fff;
+	border-top: none;
+}
